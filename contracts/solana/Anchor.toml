@@ -1,0 +1,8 @@
+[toolchain]
+anchor_version = "0.31.1"
+
+[workspace]
+members = ["programs/revenue-splitter"]
+
+[programs.localnet]
+revenue_splitter = "11111111111111111111111111111111"
