@@ -1,4 +1,4 @@
-# Web3.bio Profile API
+ñ# Web3.bio Profile API
 
 Universal Identity & Domain Resolver API for Ethereum, ENS ecosystem, Lens, Farcaster, and Solana.
 
