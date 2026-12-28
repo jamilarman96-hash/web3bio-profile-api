@@ -4,6 +4,7 @@ import Image from "next/image";
 import Script from "next/script";
 import { BASE_URL } from "../utils/utils";
 import CodeBlock from "@/components/CodeBlock";
+import IdentityGraph from "@/components/IdentityGraph";
 
 export async function generateMetadata(): Promise<Metadata> {
   const title = "Web3.bio Profile API - ENS, Lens and Farcaster APIs";
@@ -121,6 +122,7 @@ export default async function Home() {
               </a>{" "}
               search and profile services.
             </p>
+            <IdentityGraph />
             <div className="pt-4 pb-4">
               <div className="profile-examples">
                 <div className="profile-card">
